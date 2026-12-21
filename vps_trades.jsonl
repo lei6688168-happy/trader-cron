@@ -60,3 +60,4 @@
 {"ts": "2026-12-17 02:49", "sym": "gold", "act": "CLOSE", "reason": "止损", "price": 3699.9, "pnl_r": -1.226, "bal": 20023.15}
 {"ts": "2026-12-17 20:15", "sym": "gold", "act": "OPEN", "side": "多", "price": 3731.4, "stop": 3702.6, "votes": {"awesome": 1, "strategy001": 1, "ichimoku": 1, "boll_break": 1}}
 {"ts": "2026-12-18 02:44", "sym": "gold", "act": "CLOSE", "reason": "止损", "price": 3701.4, "pnl_r": -1.119, "bal": 19799.14}
+{"ts": "2026-12-21 19:28", "sym": "gold", "act": "OPEN", "side": "空", "price": 3637.9, "stop": 3659.61, "votes": {"awesome": -1, "strategy001": -1, "ichimoku": -1, "boll_break": -1}}
